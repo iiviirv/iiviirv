@@ -11,21 +11,11 @@ I’m Vahid, a developer on the **Nova** team. I build tools for people on unrel
 
 ## Selected work
 
-<a href="https://github.com/IRNova/Nova-Client"><picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/client-mobile-dark.png">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/client-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/client-dark.png">
-  <img src="assets/client-light.png" width="100%" alt="Nova Client, a VPN and proxy app for mobile and desktop. View the project.">
-</picture></a>
+<p><a href="https://github.com/IRNova/Nova-Client"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/client-mobile-dark.png"><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/client-mobile-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/client-dark.png"><img src="assets/client-light.png" width="100%" alt="Nova Client, a VPN and proxy app for mobile and desktop. View the project."></picture></a></p>
 
 In Auto mode, **Nova Client** checks which servers respond, picks the one with the lowest latency and switches automatically if it goes offline. [Get the app ↗](https://github.com/IRNova/Nova-Client/releases)
 
-<a href="https://github.com/IRNova/Nova-Server"><picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/server-mobile-dark.png">
-  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/server-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/server-dark.png">
-  <img src="assets/server-light.png" width="100%" alt="Nova Server, a self-hosted control panel. Read the documentation.">
-</picture></a>
+<p><a href="https://github.com/IRNova/Nova-Server"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/server-mobile-dark.png"><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/server-mobile-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/server-dark.png"><img src="assets/server-light.png" width="100%" alt="Nova Server, a self-hosted control panel. Read the documentation."></picture></a></p>
 
 **Nova Server** lets you set up a proxy on your own server, share a subscription by QR code and manage multiple servers from one dashboard. [Deployment guide ↗](https://github.com/IRNova/Nova-Server/blob/main/DEPLOY.md)
 
